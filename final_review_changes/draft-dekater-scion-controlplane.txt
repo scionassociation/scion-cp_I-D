@@ -5,9 +5,9 @@
 Network Working Group                                        C. de Kater
 Internet-Draft                                             N. Rustignoli
 Intended status: Informational                         SCION Association
-Expires: 31 May 2027                                             S. Hitz
+Expires: 6 June 2027                                             S. Hitz
                                                          Anapaya Systems
-                                                        27 November 2026
+                                                         3 December 2026
 
 
                           SCION Control Plane
@@ -67,7 +67,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 31 May 2027.
+   This Internet-Draft will expire on 6 June 2027.
 
 Copyright Notice
 
@@ -697,10 +697,10 @@ Table of Contents
 
    *  Availability of certificates: Every entity is required to be in
       possession of all cryptographic material including the ISD's TRC
-      and AS certificates, so that a receiver can verify any message it
-      sends.  This together with the path reversal means that the
-      receiver of a message can always obtain all this material by
-      contacting the sender.
+      and AS certificates, in order to verify any message it sends.
+      This together with the path reversal means that the receiver of a
+      message can always obtain all this material by contacting the
+      sender.
 
    *Note:* For a detailed description of a TRC and more information on
    the availability of certificates and TRCs, see
